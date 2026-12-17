@@ -17,6 +17,8 @@ metadata:
 
 # AI Brand Strategy
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Skill giúp startup và doanh nghiệp định hình bản sắc, định vị khác biệt trên thị trường và hệ thống hóa thông điệp truyền thông nhất quán từ chiến lược lõi đến câu chữ thực thi.
 
 ## Khi nào kích hoạt (When to Use)

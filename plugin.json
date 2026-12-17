@@ -1,6 +1,6 @@
 {
   "name": "ai-brand-strategy",
-  "displayName": "AI Brand Strategy - Xây dựng định vị và thông điệp thương hiệu",
+  "displayName": "AI Brand Strategy - Build brand positioning and messaging frameworks | Xây dựng định vị và thông điệp thương hiệu",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-brand-strategy",
   "homepage": "https://github.com/vbc-official/ai-brand-strategy",
-  "description": "Xây dựng định vị và thông điệp thương hiệu. Dành cho Startup, doanh nghiệp.",
+  "description": "Build brand positioning and messaging frameworks. Xây dựng định vị và thông điệp thương hiệu. Target: Startups, Businesses / Startup, doanh nghiệp.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Startup chuẩn bị ra mắt sản phẩm mới hoặc gọi vốn cần làm rõ câu chuyện thương hiệu và lý do tồn tại",
