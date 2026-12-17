@@ -16,13 +16,13 @@
 
 ### 1. Messaging House
 - **Core Brand Promise (1 câu):** `[Lời hứa giá trị tối thượng dành cho khách hàng]`
-- **Pillar 1 — [Tên trụ cột 1: VD. Tốc độ / Hiệu quả]:**
+- **Pillar 1 - [Tên trụ cột 1: VD. Tốc độ / Hiệu quả]:**
   - *Thông điệp:* ...
   - *Proof Points:* [Số liệu thực tế / Case study / Chứng nhận]
-- **Pillar 2 — [Tên trụ cột 2: VD. Tin cậy / Minh bạch]:**
+- **Pillar 2 - [Tên trụ cột 2: VD. Tin cậy / Minh bạch]:**
   - *Thông điệp:* ...
   - *Proof Points:* ...
-- **Pillar 3 — [Tên trụ cột 3: VD. Đồng hành / Dễ dùng]:**
+- **Pillar 3 - [Tên trụ cột 3: VD. Đồng hành / Dễ dùng]:**
   - *Thông điệp:* ...
   - *Proof Points:* ...
 
@@ -37,7 +37,7 @@
 
 ## Template 3: Bảng Chấm điểm & Kiểm thử Tagline (Tagline Scoring)
 
-| Phương án Tagline | Số từ (<=7) | Ngắn gọn (1–5) | Khác biệt (1–5) | Gợi lợi ích (1–5) | Tổng điểm |
+| Phương án Tagline | Số từ (<=7) | Ngắn gọn (1-5) | Khác biệt (1-5) | Gợi lợi ích (1-5) | Tổng điểm |
 |---|---|---|---|---|---|
 | `[Phương án 1]` | 5 | 5 | 4 | 5 | **19/20** |
 | `[Phương án 2]` | 6 | 4 | 5 | 4 | **19/20** |
@@ -49,20 +49,20 @@
 
 ## Worked Example (Ví dụ thực tế tại Việt Nam)
 
-**Thương hiệu:** *Sổ Thu Chi AI* (Startup ứng dụng quản lý tài chính cá nhân cho người đi làm trẻ 22–32 tuổi tại Việt Nam).
+**Thương hiệu:** *Sổ Thu Chi AI* (Startup ứng dụng quản lý tài chính cá nhân cho người đi làm trẻ 22-32 tuổi tại Việt Nam).
 
 1. **Khoảng trống định vị:** Các app ngân hàng quá khô khan, còn app ghi chép truyền thống bắt nhập tay từng khoản nên người dùng bỏ cuộc sau 7 ngày.
 2. **Golden Circle & Archetype:**
    - *Why:* Ai cũng xứng đáng làm chủ tiền bạc mà không phải sống khổ sở vì bảng tính Excel.
    - *How:* Tự động đọc tin nhắn biến động số dư và phân loại chi tiêu bằng AI tiếng Việt trong 3 giây.
-   - *Archetype:* **The Everyman (70%) + The Sage (30%)** — Thân thiện như người bạn cùng nhà, thông minh nhưng không dạy đời.
+   - *Archetype:* **The Everyman (70%) + The Sage (30%)** - Thân thiện như người bạn cùng nhà, thông minh nhưng không dạy đời.
 3. **Positioning Statement:**
    > Dành cho **nhân viên văn phòng trẻ muốn kiểm soát chi tiêu nhưng lười nhập liệu thủ công**, **Sổ Thu Chi AI** là **trợ lý tài chính cá nhân** duy nhất giúp **tổng hợp và cảnh báo dòng tiền tự động chỉ bằng chụp ảnh hóa đơn hoặc giọng nói tiếng Việt** nhờ **công nghệ AI hiểu sâu ngữ cảnh chi tiêu tại Việt Nam**.
 4. **Messaging House:**
    - *Core Promise:* "Quản lý tiền thông minh trong 5 giây mỗi ngày."
-   - *Pillar 1 (Không cần nhập tay):* Chụp bill/nói chuyện là xong — Proof: Nhận diện đúng 97% hóa đơn siêu thị, Grab, ShopeePay.
-   - *Pillar 2 (Hiểu thói quen Việt):* Tự tách tiền cà phê, tiền trọ, tiền hiếu hỉ — Proof: Bộ phân loại 40+ danh mục thuần Việt.
-   - *Pillar 3 (Cảnh báo sớm, không phán xét):* Nhắc nhẹ trước khi lố ngân sách — Proof: Người dùng tiết kiệm trung bình 18% thu nhập sau 2 tháng.
+   - *Pillar 1 (Không cần nhập tay):* Chụp bill/nói chuyện là xong - Proof: Nhận diện đúng 97% hóa đơn siêu thị, Grab, ShopeePay.
+   - *Pillar 2 (Hiểu thói quen Việt):* Tự tách tiền cà phê, tiền trọ, tiền hiếu hỉ - Proof: Bộ phân loại 40+ danh mục thuần Việt.
+   - *Pillar 3 (Cảnh báo sớm, không phán xét):* Nhắc nhẹ trước khi lố ngân sách - Proof: Người dùng tiết kiệm trung bình 18% thu nhập sau 2 tháng.
 5. **Tagline Test (Top 2 chọn lọc):**
-   - Phương án A: *"Chụp bill một chạm, tiền bạc gọn gàng."* (7 từ — Rõ hành động & lợi ích)
-   - Phương án B: *"Quản lý chi tiêu, không cần gõ phím."* (7 từ — Đánh trúng nỗi đau lười nhập tay)
+   - Phương án A: *"Chụp bill một chạm, tiền bạc gọn gàng."* (7 từ - Rõ hành động & lợi ích)
+   - Phương án B: *"Quản lý chi tiêu, không cần gõ phím."* (7 từ - Đánh trúng nỗi đau lười nhập tay)
