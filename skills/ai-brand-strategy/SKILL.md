@@ -1,18 +1,7 @@
 ---
 name: ai-brand-strategy
-description: Xây dựng định vị và thông điệp thương hiệu toàn diện theo Brand Golden Circle (Why/How/What), Brand Positioning Statement, Brand Archetypes, Messaging House, Tone of Voice matrix và kiểm thử Tagline.
-metadata:
-  code: AI-54
-  title: "AI Brand Strategy"
-  group: "Có thể thu phí"
-  priority: null
-  score: null
-  target_users: "Startup, doanh nghiệp"
-  menu_categories:
-    - "New Skills"
-    - "Business"
-    - "Marketing"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Brand Strategy: Xây dựng định vị và thông điệp thương hiệu toàn diện theo Brand Golden Circle (Why/How/What), Brand Positioning Statement, Brand Archetypes, Messaging House, Tone of Voice matrix và kiểm thử Tagline.
 ---
 
 # AI Brand Strategy
