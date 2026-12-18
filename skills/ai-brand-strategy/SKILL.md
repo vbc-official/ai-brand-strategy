@@ -1,7 +1,7 @@
 ---
 name: ai-brand-strategy
 description: >-
-  Use when applying AI Brand Strategy: Xây dựng định vị và thông điệp thương hiệu toàn diện theo Brand Golden Circle (Why/How/What), Brand Positioning Statement, Brand Archetypes, Messaging House, Tone of Voice matrix và kiểm thử Tagline.
+  Use when you need to build brand positioning and messaging frameworks | Kích hoạt khi cần xây dựng định vị và thông điệp thương hiệu.
 ---
 
 # AI Brand Strategy

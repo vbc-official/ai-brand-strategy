@@ -56,6 +56,14 @@ Copy `skills/ai-brand-strategy/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Doanh nghiệp đang gặp tình trạng thông điệp rời rạc giữa Sales, Marketing, Website và mạng xã hội (rebranding / brand refresh)"*
 - *"Cần xác định phân khúc khách hàng mục tiêu, điểm khác biệt cạnh tranh (USP/POD) và hệ thống Messaging House để đội ngũ viết nội dung bám sát"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Build brand positioning and messaging frameworks
+- **Target Audience:** Startups, Businesses
+- **Operating Manual:** See [skills/ai-brand-strategy/SKILL.md](./skills/ai-brand-strategy/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-brand-strategy to build brand positioning and messaging frameworks."*
+
 ---
 
 ## License / Giấy phép
